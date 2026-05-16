@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head><title>Iframe Practice</title></head>
+<body>
+  <h1>Main Page</h1>
+  <p>This is the main page content</p>
+
+  <iframe 
+    id="my-iframe" 
+    title="Practice Iframe"
+    srcdoc="
+      <html>
+        <body>
+          <h2>Inside the iframe</h2>
+          <input id='name-input' placeholder='Enter your name' />
+          <button id='submit-btn'>Submit</button>
+          <p id='result'></p>
+          <script>
+            document.getElementById('submit-btn').onclick = function() {
+              var val = document.getElementById('name-input').value;
+              document.getElementById('result').textContent = 'Hello ' + val + '!';
+            }
+          </script>
+        </body>
+      </html>
+    "
+    width="400" 
+    height="200" 
+    style="border:1px solid #ccc;">
+  </iframe>
+</body>
+</html>
